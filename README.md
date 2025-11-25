@@ -37,11 +37,11 @@ Main steps implemented:
 7. **Model Training & Evaluation**
    - Train a **Linear Regression** model on the processed data.
    - Evaluate using standard regression metrics (e.g., MAE, RMSE, R²).  
-   > 📌 You can update this README with your actual metric values once computed.
+   >  You can update this README with your actual metric values once computed.
 
 ---
 
-## 🧾 Dataset
+##  Dataset
 
 The project uses the **Auto MPG** dataset (originally from the UCI Machine Learning Repository).  
 The dataset columns are:
